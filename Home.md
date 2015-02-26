@@ -8,5 +8,5 @@
 
 - Go to a [sample case](http://www.mdrc.org/publication/behavioral-science-case-study)
 - Ask a question on the [forum](google.com)
-- Read a book from the [reading list](
+- Read a book from the [reading list](Reading-List)
 
