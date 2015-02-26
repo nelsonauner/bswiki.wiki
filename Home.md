@@ -7,6 +7,6 @@
 ## Where should I go? 
 
 1. - Go to a [sample case](http://www.mdrc.org/publication/behavioral-science-case-study)
-1. - Ask a question on the [forum](google.com)
+1. - Ask a question on the [forum](issues)
 1. - Read a book from the [reading list](Reading-List)
 
