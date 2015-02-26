@@ -1,4 +1,4 @@
-# Welcome to the behavioral science wiki
+# Welcome to the BS wiki!
 
 ***
 
